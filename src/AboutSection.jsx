@@ -106,6 +106,7 @@ const AboutSection = () => (
       transition={{ duration: 1, type: "spring", stiffness: 120 }}
     >
       <div className="grid grid-cols-2 grid-rows-3 gap-4">
+        
         <Link to="/products">
           <img
             src="https://i.pinimg.com/736x/97/06/52/970652e99fc7b6f1802451016ed78511.jpg"
@@ -124,6 +125,10 @@ const AboutSection = () => (
           />
         </Link>
 
+
+
+
+
         <Link to="/products">
           <img
             src="https://i.pinimg.com/736x/8b/28/c0/8b28c0f5f6edd45fc7c4b29a99cb03f3.jpg"
@@ -133,14 +138,7 @@ const AboutSection = () => (
           />
         </Link>
 
-        <Link to="/products">
-          <img
-            src="https://i.pinimg.com/736x/43/0f/19/430f199700551bdfc39c4ec1a0771016.jpg"
-            alt="designer knob"
-            className="rounded-xl shadow-lg object-cover w-full h-52 cursor-pointer hover:scale-105 transition"
-            loading="lazy"
-          />
-        </Link>
+      
         
         <Link to="/products">
           <img

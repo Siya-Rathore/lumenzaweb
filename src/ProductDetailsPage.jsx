@@ -21,16 +21,28 @@ const allProducts = {
       img: "https://i.pinimg.com/736x/a8/cb/55/a8cb550207666bf46490a4e56938e895.jpg",
     },
   ],
+   
   "door-controls": [
+    
     {
-      slug: "Mortise",
-      name: "Mortise",
+      slug: "Neo Series",
+      name: "Neo Series",
       img: "https://i.pinimg.com/736x/19/79/94/1979943f69cb01aebd0964e932aec1dd.jpg",
+    },
+     {
+      slug: "Senista Series",
+      name: "Senista Series",
+      img: "/images/door-controls/digital-lock.jpeg",
     },
     {
       slug: "Door Closer",
       name: "Door Closer",
       img: "https://i.pinimg.com/736x/2a/8b/78/2a8b787210cb5f27fc5eba008538ab60.jpg",
+    },
+    {
+      slug: "Pad Lock",
+      name: "Pad Lock",
+      img:  "/images/door-controls/Pad-lock.jpeg",
     },
   ],
   "kitchen-accessories": [
@@ -64,15 +76,11 @@ const allProducts = {
       img: "https://i.pinimg.com/736x/58/02/35/5802351522470e7e97abe26b7e43010a.jpg",
     },
     {
-      slug: "Wardrobe Lock",
-      name: "Wardrobe Lock",
+      slug: "Furniture Lock",
+      name: "Furniture Lock",
       img: "https://i.pinimg.com/736x/1f/b9/83/1fb983f1b894c1714751c60d47f49c82.jpg",
     },
-    {
-      slug: "Knob",
-      name: "Knob",
-      img: "https://i.pinimg.com/736x/ba/dc/7a/badc7aa979675cebb55a042663f3dd55.jpg",
-    },
+  
     {
       slug: "Bed Fittings",
       name: "bed fittings",

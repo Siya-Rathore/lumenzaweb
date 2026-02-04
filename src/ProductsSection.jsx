@@ -10,6 +10,9 @@ const products = [
     name: "Door Controls",
     img: "https://i.pinimg.com/736x/0c/2e/ec/0c2eec5c7726a153435749cc87705283.jpg",
   },
+
+
+
   {
     name: "Kitchen Accessories",
     img: "https://i.pinimg.com/736x/b3/1a/34/b31a34dac39a5c6655cc4547c23609fd.jpg",

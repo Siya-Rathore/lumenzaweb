@@ -7,6 +7,7 @@ module.exports = {
       // This section sets Montserrat as the default font
       fontFamily: {
         sans: ['Montserrat', ...defaultTheme.fontFamily.sans],
+        
       },
     },
   },

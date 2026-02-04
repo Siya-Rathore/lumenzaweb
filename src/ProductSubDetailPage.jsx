@@ -209,8 +209,8 @@ const allSubProducts = {
             },
         ],
     },
-    "Mortise": {
-    name: "Mortise",
+    "Neo Series": {
+    name: "Neo Series",
     details: [
         { img: "https://i.pinimg.com/736x/ff/6c/1f/ff6c1fce0616e237c733c8cd3edc9909.jpg", title: "LM - 3101", finishes: ["Satin Finish", "Z Black Finish", "Antique Finish", "B. Satin Finish"] },
         { img: "https://i.pinimg.com/736x/6e/eb/4a/6eeb4a72e94f1adc55416a2479e9e2c3.jpg", title: "LM - 3102", finishes: ["Satin Finish","Z Black Finish", "Antique Finish", "B. Satin Finish"] },
@@ -241,6 +241,98 @@ const allSubProducts = {
         { img: "https://i.pinimg.com/736x/a8/d7/a5/a8d7a517f73b18aec13c16b48b3f78f6.jpg", title: "CYLINDER", finishes: ["S.S. Matt Finish", "B. Antique Finish", "Z Black Finish", "BL Satin Finish", "PVD GL Finish", "Cylinder Sizes(mm) - 60,70,80,90"] },
     ]
 },
+
+
+
+
+
+"Senista Series": {
+  name: "Senista Series",
+  details: [
+    {
+      img: "/images/door-controls/digital-lock1.jpeg",
+      title: "LM - 5001",
+      finishes: ["SS + CP", "RG PVD + MTBLK", "AB + Gold PVD", "Ch BLK + JET Black"]
+    },
+    {
+      img: "/images/door-controls/digital-lock2.jpeg",
+      title: "LM - 5002",
+      finishes:["AB",  "Mt Blk", "Gold PVD (Rosset)" , "RG PVD (Rosset)"]
+    },
+    {
+      img: "/images/door-controls/digital-lock3.jpeg",
+      title: "LM - 5003",
+      finishes: ["Mt Blk", "SS MATT","Gold PVD", "RG PVD"]
+    },
+  
+
+
+{
+      img: "/images/door-controls/digital-lock4.jpeg",
+      title: "LM - 5004",
+      finishes: ["AB" , "SS MATT" ," Gold PVD" , "RG PVD"]
+    },  
+  
+    {
+      img: "/images/door-controls/digital-lock5.jpeg",
+      title: "LM - 5005",
+      finishes: ["SS + CP" , "RG PVD + MTBLK" , "AB + Black","G PVD + JET BLK"]
+    },
+    {
+      img: "/images/door-controls/digital-lock6.jpeg",
+      title: "LM - 5006",
+      finishes: ["SS + CP", "RG PVD + MTBLK","AB + Black","G PVD + JET BLK"]
+    },
+    {
+      img: "/images/door-controls/digital-lock7.jpeg",
+      title: "LM - 5007",
+      finishes: ["SS + CP", "RG PVD + MTBLK" ,"AB + Gold PVD","Ch BLK + JET Black"]
+    },
+     {
+      img: "/images/door-controls/digital-lock7.jpeg",
+      title: "LM - 5008",
+      finishes: ["SS + CP", "RG PVD + MTBLK" ,"AB + Gold PVD","Ch BLK + JET Black"]
+    },
+  
+       {
+      img: "/images/door-controls/digital-lock9.jpeg",
+      title: "LM - 5009",
+      finishes: ["SS + CP" ,"RG PVD + MTBLK" , "AB + Gold PVD","Ch BLK + JET Black"]
+    },
+       {
+      img: "/images/door-controls/digital-lock10.jpeg",
+      title: "LM - 5010",
+      finishes: ["SS + CP" , "RG PVD + MTBLK", "AB + Gold PVD","Ch BLK + JET Black"]
+    },
+         {
+      img: "/images/door-controls/digital-lock11.jpeg",
+      title: "LM - 5011",
+      finishes: ["SS + CP" , "RG PVD + MTBLK", "AB + Gold PVD","Ch BLK + JET Black"]
+    },
+         {
+      img: "/images/door-controls/digital-lock12.jpeg",
+      title: "LM - 5012",
+      finishes: ["SS" ,"RG PVD", "Gold PVD" , "JET BLACK"]
+    },
+         {
+      img: "/images/door-controls/digital-lock13.jpeg",
+      title: "LM - 5013",
+      finishes: ["SS + CP" , "RG PVD + MTBLK", "AB + Gold PVD","Ch BLK + JET Black"]
+    },
+         {
+      img: "/images/door-controls/digital-lock14.jpeg",
+      title: "LM - 5014",
+      finishes: ["SS" ,"RG PVD", "Gold PVD" , "JET BLACK"]
+    },
+         {
+      img: "/images/door-controls/digital-lock15.jpeg",
+      title: "LM - 5015",
+      finishes: ["SS + CP" , "RG PVD + MTBLK", "AB + Gold PVD","Ch BLK + JET Black"]
+    },
+
+  ]
+},
+
     "Door Closer": {
         name: "Door Closer",
         description:
@@ -251,6 +343,24 @@ const allSubProducts = {
         ],
         features: [
             "Smooth Closing Action", "Adjustable Speed", "Durable Steel Build", "Sleek Design", "Capacity - 60 kg", "Door width - 950 mm",
+        ],
+        finishes: ["Satin", "Gold", "Black"],
+    },
+
+   
+    "Pad Lock": {
+        name: "Pad Lock",
+        description:"High-Security Locks with Precision Finish",
+      images: [
+        "/images/door-controls/kaiser.jpeg",
+        
+      "/images/door-controls/kaiser1.jpeg",
+      "/images/door-controls/kaiser2.jpeg",
+      "/images/door-controls/kaiser3.jpeg",
+                    
+        ],
+        features: [
+            "Durable Brass with hardened shackle included with 3 Keys", "Heavy duty stainless steel padlock", "Sizes : 40, 50, 65 & 75mm", "Sleek Design",
         ],
         finishes: ["Satin", "Gold", "Black"],
     },
@@ -326,11 +436,14 @@ const allSubProducts = {
             "Download PDF for the detailed products catalogue.",
         ],
     },
-    "Wardrobe Lock": {
-        name: "Wardrobe Lock",
+    "Furniture Lock": {
+        name: "furniture Lock",
         description:
             "Lumenza sources high-quality wardrobe locks known for their sturdy construction, smooth locking mechanism, and aesthetic appeal. These locks are designed to fit various wardrobe types and ensure enhanced security alongside elegant finishes. These locks are widely used in office furniture, residential storage cabinets, and retail fixtures to prevent unauthorized access.",
-        images: ["https://i.pinimg.com/736x/1f/b9/83/1fb983f1b894c1714751c60d47f49c82.jpg"],
+        images: ["https://i.pinimg.com/736x/1f/b9/83/1fb983f1b894c1714751c60d47f49c82.jpg",
+        "/images/door-controls/furniture-lock.jpeg",
+      "/images/door-controls/furniture1-lock.jpeg",
+      "/images/door-controls/furniture2-lock.jpeg",],
         features: [
             "Secure Key Operation: Provides reliable access control via a uniquely cut key and cylinder mechanism, reducing unauthorized opening.",
             "Simple Installation: Mounts easily with screws and a single hole in most cabinet or drawer faces, accommodating various thicknesses.",
@@ -340,24 +453,7 @@ const allSubProducts = {
             "Download PDF for the detailed products catalogue.",
         ],
     },
-    "Knob": {
-        name: "Knob",
-        description:
-            "Lumenza company recognized for its premium, design-forward cabinet knobs that combine functionality with modern aesthetics. Our knob collection offers a refined touch for contemporary and classic interiors, ensuring quality and versatility for every space.",
-        images: [
-            "https://i.pinimg.com/736x/43/0f/19/430f199700551bdfc39c4ec1a0771016.jpg",
-            "https://i.pinimg.com/736x/01/ab/d6/01abd6678c77d43200a8ff869b9f2822.jpg",
-            "https://i.pinimg.com/736x/44/1e/09/441e09a0cfa6cc5f6d7f87b47b3302a3.jpg",
-        ],
-        features: [
-            "Designer Styles: Lumenza's knob portfolio includes geometric, minimalist, and decorative designs, available in round, rectangular, and artistic shapes.",
-            "Wide Range of Finishes: Options include chrome, gold, matte black, copper, and multi-tone combos, ensuring compatibility with any cabinetry style",
-            "Ergonomic Handling: Designs feature smooth edges and comfortable contours for easy, everyday use.",
-            "Easy Installation: Each knob is engineered for quick installation, with standard fittings that are compatible with most cabinet types.",
-            "Customization: Lumenza can offer bespoke designs and finishes to meet specific project needs, bringing unique character to living or working spaces.",
-            "Download PDF for the detailed products catalogue.",
-        ],
-    },
+    
     "Silicone": {
         name: "Silicone",
         description: (
@@ -381,18 +477,18 @@ const allSubProducts = {
     },
     "Bed Fittings": {
         name: "Bed Fittings",
-       /* description: (
+        description: (
             <li>
                 <strong>GP300</strong> is one part acetic cure silicone sealant. A strong, fast curing, general purpose & is unaffected by rain, sunlight, snow etc. It is formulated with years if experience on a wide range of applications. It is a silicone sealant with high UV & water resistance.
             </li>
         ),
-        */
+        
         images: [
             "https://i.pinimg.com/736x/28/e7/f7/28e7f7d9cdb4651030153a5d06093a71.jpg",
             "https://i.pinimg.com/736x/58/2e/fe/582efe311f863f94da14d7c7601f4fb7.jpg",
             "https://i.pinimg.com/736x/2d/6b/3f/2d6b3f43e6ed417a3687af0ab3a61c6a.jpg",
         ],
-        /*features: [
+        features: [
             "GP-300",
             "Premium Grade Acetoxy Silicone Sealant",
             "Superior Adhesion On Glass",
@@ -400,21 +496,21 @@ const allSubProducts = {
             "Good Elasticity",
             "Excellent UV Resistance",
             "For any info fill query form and submit",
-        ],*/
+        ],
     },
     "Table Bracket": { 
         name: "Table Bracket",
-       /* description: (
+        description: (
             <li>
                 <strong>GP300</strong> is one part acetic cure silicone sealant. A strong, fast curing, general purpose & is unaffected by rain, sunlight, snow etc. It is formulated with years if experience on a wide range of applications. It is a silicone sealant with high UV & water resistance.
             </li>
         ),
-        */
+        
         images: [
             "https://i.pinimg.com/736x/f1/67/db/f167dba4ab07f8e0e6d69eec692cd279.jpg",
             "https://i.pinimg.com/736x/b4/2e/7b/b42e7b357e34a729b27614ace2443d99.jpg",
         ],
-        /*features: [
+        features: [
             "GP-300",
             "Premium Grade Acetoxy Silicone Sealant",
             "Superior Adhesion On Glass",
@@ -422,7 +518,7 @@ const allSubProducts = {
             "Good Elasticity",
             "Excellent UV Resistance",
             "For any info fill query form and submit",
-        ],*/
+        ],
     },
 };
 
@@ -478,7 +574,7 @@ const ProductSubDetailPage = () => {
             <div className="p-8 flex-1">
               <h2 className="text-2xl font-bold text-gray-800 mb-2">Download Our Catalog</h2>
               <p className="text-gray-600 mb-6">Explore our complete collection. Get detailed specifications and view all our products in one convenient PDF file.</p>
-              <a href="https://1drv.ms/b/c/787E0745D45C1EC6/EfjLRCDiQsFHo_i176e9iTcBKRdVrpzUGYTxI4GdsSqnvQ?e=24JQyW" download target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 transition-transform duration-300 hover:scale-105">
+              <a href="https://1drv.ms/b/c/787E0745D45C1EC6/IQCfcAzfdXogRL4iYZ1Dsc0OAQh4gizPbhUAguFrrVYVNtE?e=hJTG1r" download target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 transition-transform duration-300 hover:scale-105">
                 <svg className="w-5 h-5 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
                   <path fillRule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
